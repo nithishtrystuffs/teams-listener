@@ -70,7 +70,7 @@ jobs:
           "$hash  $($exe.Name)" | Out-File -Encoding ascii desktop\dist\SHA256SUMS.txt
           Get-Content desktop\dist\SHA256SUMS.txt
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: installer
           path: |
